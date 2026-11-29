@@ -8,17 +8,17 @@
 
 ## Design
 - Add one plain-text file, `hello.txt`.
-- **Location (Proposed, pending director approval):** the repository root.
+- **Location (approved by the director in the story, PR #8):** the repository root.
 - Encoding is UTF-8, with a single line ending in a newline.
-- **Wording (Proposed, pending director approval):**
+- **Wording (approved by the director in the story, PR #8):**
 
   ```
   Hello, reader!
   ```
 
 ## Verification
-- `hello.txt` exists at the approved location (proposed: repository root).
-- It contains an English greeting addressed to the reader, matching the approved wording (proposed above).
+- `hello.txt` exists at the approved location (the repository root).
+- It contains an English greeting addressed to the reader, matching the approved wording (above).
 
 ## Out of scope
 Code, build steps, and translations.
