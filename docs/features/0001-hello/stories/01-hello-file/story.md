@@ -1,0 +1,1 @@
+Add hello.txt at the repository root containing exactly one line: Hello, reader!. Acceptance: TC-01 the file exists at the root; TC-02 its content is exactly Hello, reader! followed by a newline.
